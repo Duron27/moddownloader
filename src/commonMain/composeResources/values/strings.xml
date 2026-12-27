@@ -1,0 +1,5 @@
+<resources>
+    <string name="nexus_api_key">Nexus API Key</string>
+    <string name="remove_api_key">Remove API Key</string>
+    <string name="save">Save</string>
+</resources>

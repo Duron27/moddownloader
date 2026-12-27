@@ -1,0 +1,5 @@
+<resources>
+    <string name="nexus_api_key">Nexus API ключ</string>
+    <string name="remove_api_key">Удалить API ключ</string>
+    <string name="save">Сохранить</string>
+</resources>

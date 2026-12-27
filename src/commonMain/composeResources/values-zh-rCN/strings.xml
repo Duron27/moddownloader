@@ -1,0 +1,5 @@
+<resources>
+    <string name="nexus_api_key">Nexus API密钥</string>
+    <string name="remove_api_key">移除API密钥</string>
+    <string name="save">保存</string>
+</resources>
